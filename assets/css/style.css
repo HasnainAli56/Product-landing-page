@@ -1,0 +1,12 @@
+.img_container {
+    background-image: url("../../../4.jpeg");
+    position: relative;
+    height: 120vh;
+    width: 50%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    top: -150px;
+    left: -50px;
+    animation: float 3s ease-in-out infinite;
+}
